@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web dee owl-carousel</title>
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+    <style>
+
+        body{
+            background-color: black;
+        }
+
+        .owl-carousel div{
+            /* padding: 10px; */
+            padding: 5px;
+
+        }
+
+        .class1 img{
+            border-radius: 30px;
+            /* padding: 20px; */
+            width: 700px;
+            height: 400px;
+            /* box-shadow: 2px 3px 4px 2px black; */
+            /* box-shadow: 9px 1px 27px -3px #795548; */
+           box-shadow: -2px -1px 212px 3px #d1d1d1;
+           transition-duration: 1s;
+
+            
+        }
+        .class1 img:hover{
+            scale: 1.1;
+           box-shadow: -2px -1px 39px 3px #2facff;
+           width: 450px;
+           height: 400px;
+            translate: -50px 150px;
+
+
+
+
+        }
+
+    </style>
+
+
+</head>
+<body>
+    
+
+
+
+    <div class="owl-carousel owl-theme class1">
+        <div class="item"><img src="https://img.freepik.com/free-photo/creative-cloud-concept-glass-cube-cloudscape-digital-metaverse-infrastructure_90220-1366.jpg?t=st=1689622350~exp=1689625950~hmac=9963d9da4433a958ce8ce62c09171eef603381eea8d26db4b05b3d46d565918f&w=740"/></div>
+        <div class="item"><img src="https://img.freepik.com/free-photo/cloud-data-storage-rack-concept-glass-cube-cloudscape-digital-metaverse-server-global-network-business-web-database-backup-computer-private-infrastructure-technology_90220-1363.jpg?t=st=1689622419~exp=1689626019~hmac=67a2a090367151bfbe0267e8a9c7c154e33ce3bead17c63f89113f30fe07f46d&w=740"/></div>
+        <div class="item"><img src="https://img.freepik.com/free-photo/magical-girl-with-cloud-her-head_71767-112.jpg?t=st=1689619234~exp=1689622834~hmac=f1fffeb96b25dc4c31b48d9c10cbc2f44c259174741e0f943c2ef0462413fc9e&w=740"/></div>
+        <div class="item"><img src="https://img.freepik.com/premium-vector/illustration-love-valentine-day_60545-291.jpg?w=740"/></div>
+        <div class="item"><img src="https://img.freepik.com/premium-photo/birthday-cake-with-candles-illustration-generative-ai_115919-4439.jpg?w=740"/></div>
+        <div class="item"><img src="https://img.freepik.com/premium-vector/lovely-couple-design-soft-pink-background-with-bicyclepaper-art-style_474511-116.jpg?w=740"/></div>
+        <div class="item"><img src="https://img.freepik.com/free-photo/jungle-background-forest-nature-scene-futuristic-generative-ai_191095-515.jpg?t=st=1689622292~exp=1689625892~hmac=e04e82d3104f0a8998c2b813af414e3cd2cd5ce57b78df873bfb7ff9ad607dc4&w=740"/></div>
+        <div class="item"><img src="https://img.freepik.com/free-vector/flat-design-forest-landscape_23-2149162734.jpg?w=740&t=st=1689621946~exp=1689622546~hmac=93dbc682de9eeac51ceccaff7e4155c097987b0a0e1f7b70b77395941a40ca9d"/></div>
+        <div class="item"><img src="https://img.freepik.com/premium-vector/flat-design-autumn-landscape-with-river_23-2149162727.jpg?w=740"/></div>
+        <div class="item"><img src="https://img.freepik.com/free-photo/owl-with-orange-eyes-sits-branch_1340-28857.jpg?t=st=1689622482~exp=1689626082~hmac=64ea39592c1452c876bdb8aab0d8f02d43a71b69c426a9edfc9524e1a41b54a2&w=740"/></div>
+        <div class="item"><img src="https://img.freepik.com/free-photo/colorful-lion-with-rainbow-mane_1340-39384.jpg?t=st=1689622649~exp=1689626249~hmac=d67caf45a6341d6f1c2ca8a263cac1e95a07c4ea182455442fbe2b8445efa6d4&w=740"/></div>
+        <div class="item"><img src="https://img.freepik.com/free-photo/cute-ai-generated-cartoon-bunny_23-2150288886.jpg?t=st=1689622689~exp=1689626289~hmac=b4b356d04909be58fe8f1c58fa300797f1b09c6b01e624f58d85c65f5b19d3d9&w=740"/></div>
+        <!-- <div class="item"><img src="https://www.freepik.com/free-ai-image/free-photo-ramadan-kareem-eid-mubarak-pink-mosque_39780233.htm#page=2&query=muslim&position=36&from_view=search&track=ais_ai_generated"/></div> -->
+
+       
+    </div>
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script>
+        $(document).ready(function() {
+         $('.owl-carousel').owlCarousel({
+loop:true,
+margin:12,
+autoplay:true,
+nav:false,
+rewindNav:false,
+autoplayTimeout:2000,
+dots:false,
+mouseDrag: true,
+pullDrag: true,
+stagePadding: 30,
+slideBy: 2,
+slideTransition: 'linear',
+lazyLoad: true,
+autoplayHoverPause: true,
+responsive:{
+    0:{
+        items:1
+       
+    },
+    600:{
+        items:4,
+        
+    },
+    1000:{
+        items:4,
+    }
+}
+  })
+    });
+
+    </script>
+
+</body>
+</html>
